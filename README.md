@@ -272,3 +272,12 @@ For issues and questions:
 - Verify your checkpoint is compatible with this release
 
 [![Star History Chart](https://api.star-history.com/svg?repos=dreamzero0/dreamzero&type=Date)](https://star-history.com/#dreamzero0/dreamzero&Date)
+
+
+## 🔐 API Note
+You are responsible for your API keys and quota.
+Do not commit secrets to code.
+## 🤝 Contributing
+Add examples for new API endpoints.
+## 📄 License
+MIT
